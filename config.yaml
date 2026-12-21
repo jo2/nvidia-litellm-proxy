@@ -12,5 +12,24 @@ model_list:
       model: nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b
       api_key: os.environ/NVIDIA_NIM_API_KEY
 
+  - model_name: gpt-6-luna
+    litellm_params:
+      model: gpt-6-luna
+      api_base: http://omniroute:20128/v1
+      api_key: os.environ/OMNIROUTE_API_KEY
+
+  - model_name: gpt-6.1-terra
+    litellm_params:
+      model: gpt-6.1-terra
+      api_base: http://omniroute:20128/v1
+      api_key: os.environ/OMNIROUTE_API_KEY
+
+  - model_name: gpt-6-sol
+    litellm_params:
+      model: gpt-6-sol
+      api_base: http://omniroute:20128/v1
+      api_key: os.environ/OMNIROUTE_API_KEY
+
+
 litellm_settings:
   master_key: os.environ/LITELLM_MASTER_KEY
